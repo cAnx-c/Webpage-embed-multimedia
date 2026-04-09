@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotifry — Tu música, tu mundo</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Circular+Std:wght@400;700&family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header id="top" class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 01-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.622.622 0 11-.277-1.215c3.809-.87 7.076-.496 9.712 1.115a.623.623 0 01.207.857zm1.223-2.722a.779.779 0 01-1.072.257C14.1 12.174 10.539 11.7 7.2 12.652a.779.779 0 11-.451-1.49c3.773-1.143 8.458-.588 11.635 1.468a.78.78 0 01.425 1.072zm.105-2.835C14.69 9.065 9.75 8.9 6.848 9.77a.936.936 0 11-.543-1.79c3.353-1.017 8.927-.82 12.448 1.348a.935.935 0 11-.839 1.539z"/>
+        </svg>
+        <span class="logo-text">Spotifry</span>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#musica" class="nav-link">Música</a>
+        <a href="#galeria" class="nav-link">Galería</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer" class="btn-secondary">Abrir Spotify</a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="btn-primary">Explorar</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Plataforma multimedia</p>
+      <h1 class="hero-title">Spotifry,<br/><em>tu mundo.</em></h1>
+      <p class="hero-sub">Playlist, audio y artistas en un estilo inspirado en Spotify. Escucha tus canciones favoritas sin salir de la página.</p>
+      <div class="hero-cta">
+        <a href="#musica" class="btn-primary big">Escuchar música</a>
+        <a href="#galeria" class="btn-ghost big">Ver artistas</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="artist-bubbles">
+        <div class="bubble b1">
+          <img src="images/BadBunny.jpg" alt="Bad Bunny" />
+          <span>Bad Bunny</span>
+        </div>
+        <div class="bubble b2">
+          <img src="images/ArticMonkeys.jpg" alt="Arctic Monkeys" />
+          <span>Arctic Monkeys</span>
+        </div>
+        <div class="bubble b3">
+          <img src="images/SabrinaCarpenter.jpg" alt="Sabrina Carpenter" />
+          <span>Sabrina</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="site-main">
+
+    <section id="musica" class="content-section alt-bg" aria-labelledby="musica-title">
+      <div class="section-header">
+        <div class="section-tag">🎵 Música</div>
+        <h2 id="musica-title" class="section-title">Playlists y canciones</h2>
+        <p class="section-desc">Escucha tu música local directamente desde tu navegador</p>
+      </div>
+      <div class="cards-grid music-grid">
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/BadBunny.jpg" alt="Bad Bunny - BOKeTE" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">BOKeTE — Bad Bunny</h3>
+            <p class="card-desc">Reggaeton intenso con ritmos urbanos y letras impactantes.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/BAD BUNNY - BOKeTE (Video Oficial) _ DeBÍ TiRAR MáS FOToS (320).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/ArticMonkeys.jpg" alt="Arctic Monkeys - Do I Wanna Know" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">Do I Wanna Know — Arctic Monkeys</h3>
+            <p class="card-desc">Rock alternativo con guitarras hipnotizantes y ritmo envolvente.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/Arctic Monkeys - Do I Wanna Know (Official Video).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/SabrinaCarpenter.jpg" alt="Sabrina Carpenter - Manchild" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">Manchild — Sabrina Carpenter</h3>
+            <p class="card-desc">Pop moderno con producción electrónica y voces envolventes.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/Sabrina Carpenter - Manchild (Official Video) (320).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/alvarodiaz.jpg" alt="Álvaro Díaz - Babysita" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">Babysita — Álvaro Díaz</h3>
+            <p class="card-desc">Trap latino con ritmos pegadizos y letras cautivadoras.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/Alvaro Diaz - Babysita _3 (Audio) (320).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/Jaze.jpg" alt="Jaze - LAS CONSECUENCIAS" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">LAS CONSECUENCIAS — Jaze</h3>
+            <p class="card-desc">Jazz contemporáneo con texturas musicales profundas y emotivas.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/Jaze - LAS CONSECUENCIAS [QNEPT_ 0001 Live Session] (320).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/Mene.jpg" alt="Méne - Corte" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">Corte — Méne</h3>
+            <p class="card-desc">Trap urbano con beats incisivos y mensajes impactantes.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/Méne - Corte (320).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/Nsqk.jpg" alt="Nsqk - Si En Tu Mente Estuve" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">Si En Tu Mente Estuve — Nsqk</h3>
+            <p class="card-desc">Hip hop emotivo con letras profundas y producción sofisticada.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/Nsqk - Si En Tu Mente Estuve (Video Oficial) _ ROY (320).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card music-card audio-card">
+          <div class="card-embed">
+            <img src="images/Humbre.jpg" alt="Humbe - Te Lo Prometo" />
+          </div>
+          <div class="card-info">
+            <span class="card-tag">Audio local</span>
+            <h3 class="card-title">Te Lo Prometo — Humbe</h3>
+            <p class="card-desc">Trap lírico con mensajes románticos y ritmos urbanos.</p>
+            <audio controls aria-label="Reproductor de audio local">
+              <source src="audio/HUMBE - Te Lo Prometo (Lyric Video) (320).mp3" type="audio/mpeg" />
+              Tu navegador no soporta el elemento audio.
+            </audio>
+            <a href="#galeria" class="card-link">Ver artista ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="galeria" class="content-section" aria-labelledby="galeria-title">
+      <div class="section-header">
+        <div class="section-tag">🖼️ Galería</div>
+        <h2 id="galeria-title" class="section-title">Nuestros artistas</h2>
+        <p class="section-desc">Descubre la música de artistas increíbles</p>
+      </div>
+      <div class="gallery-grid">
+
+        <article class="gallery-item featured">
+          <img src="images/BadBunny.jpg" alt="Bad Bunny" />
+          <div class="gallery-overlay">
+            <h3>Bad Bunny</h3>
+            <p>Reggaeton · Trap Latino</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <img src="images/ArticMonkeys.jpg" alt="Arctic Monkeys" />
+          <div class="gallery-overlay">
+            <h3>Arctic Monkeys</h3>
+            <p>Rock · Indie</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <img src="images/SabrinaCarpenter.jpg" alt="Sabrina Carpenter" />
+          <div class="gallery-overlay">
+            <h3>Sabrina Carpenter</h3>
+            <p>Pop · R&B</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <img src="images/alvarodiaz.jpg" alt="Álvaro Díaz" />
+          <div class="gallery-overlay">
+            <h3>Álvaro Díaz</h3>
+            <p>Trap Latino · Urbano</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <img src="images/Jaze.jpg" alt="Jaze" />
+          <div class="gallery-overlay">
+            <h3>Jaze</h3>
+            <p>Jazz · Soul</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <img src="images/Mene.jpg" alt="Méne" />
+          <div class="gallery-overlay">
+            <h3>Méne</h3>
+            <p>Trap · Urbano</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <img src="images/Nsqk.jpg" alt="Nsqk" />
+          <div class="gallery-overlay">
+            <h3>Nsqk</h3>
+            <p>Hip Hop · Trap</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+        <article class="gallery-item">
+          <img src="images/Humbre.jpg" alt="Humbe" />
+          <div class="gallery-overlay">
+            <h3>Humbe</h3>
+            <p>Trap · Urbano</p>
+            <a href="#musica" class="gallery-link">Escuchar</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo small">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 01-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.622.622 0 11-.277-1.215c3.809-.87 7.076-.496 9.712 1.115a.623.623 0 01.207.857zm1.223-2.722a.779.779 0 01-1.072.257C14.1 12.174 10.539 11.7 7.2 12.652a.779.779 0 11-.451-1.49c3.773-1.143 8.458-.588 11.635 1.468a.78.78 0 01.425 1.072zm.105-2.835C14.69 9.065 9.75 8.9 6.848 9.77a.936.936 0 11-.543-1.79c3.353-1.017 8.927-.82 12.448 1.348a.935.935 0 11-.839 1.539z"/>
+          </svg>
+          <span class="logo-text">Spotifry</span>
+        </div>
+        <p class="footer-tagline">Multimedia embebido · HTML & CSS · Sin JavaScript</p>
+      </div>
+      <nav class="footer-links" aria-label="Enlaces de pie de página">
+        <div class="footer-col">
+          <h4>Secciones</h4>
+          <a href="#top">Inicio</a>
+          <a href="#musica">Música</a>
+          <a href="#galeria">Galería</a>
+        </div>
+        <div class="footer-col">
+          <h4>Artistas</h4>
+          <a href="#galeria">Bad Bunny</a>
+          <a href="#galeria">Arctic Monkeys</a>
+          <a href="#galeria">Sabrina Carpenter</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Spotifry · Webpage embed multimedia</p>
+    </div>
+  </footer>
+
+</body>
+</html>
